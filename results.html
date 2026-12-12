@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/logo_180.png" />
+    <link rel="apple-touch-icon" href="/logo_180.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="manifest" href="/manifest.json" />
+    <title>itamar/media</title>
+    <meta name="description" content="Your roadmap to building a thriving digital marketing agency, from the ground up to 20,000₪ in monthly revenue." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://itamaracademy.com" />
+    <meta property="og:title" content="itamar/media" />
+    <meta property="og:description" content="Your roadmap to building a thriving digital marketing agency, from the ground up to 20,000₪ in monthly revenue." />
+    <meta property="og:image" content="https://itamaracademy.com/og_1200x630.png" />
+    <meta property="og:image:width" content="1024" />
+    <meta property="og:image:height" content="1024" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://itamaracademy.com/og_1200x630.png" />
+    <meta name="theme-color" content="#07090d" />
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "itamar/media", "url": "https://itamaracademy.com"}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "itamar/media", "url": "https://itamaracademy.com", "logo": "https://itamaracademy.com/logo_512.png"}</script>
+    <script>
+      // Per-route titles, as Base44 served them (it rendered them server-side; GitHub Pages serves one shell).
+      (function () {
+        var titles = {"/login": "itamar/media", "/register": "Register | itamar/media", "/forgot-password": "Forgot Password | itamar/media", "/reset-password": "Reset Password | itamar/media", "/admin": "20K Academy", "/accessibility": "Accessibility Statement | itamar/media", "/terms": "Terms | itamar/media"};
+        var base = "itamar/media", last = null;
+        var sync = function () {
+          var p = location.pathname.replace(/\/+$/, "") || "/";
+          if (p === last) return;
+          last = p;
+          document.title = titles[p] || base;
+        };
+        ["pushState", "replaceState"].forEach(function (k) {
+          var orig = history[k];
+          history[k] = function () { var r = orig.apply(this, arguments); try { sync(); } catch (e) {} return r; };
+        });
+        window.addEventListener("popstate", sync);
+        sync();
+      })();
+    </script>
+    <script type="module" crossorigin src="/index-D4-j_j6j.js"></script>
+    <link rel="stylesheet" crossorigin href="/index-_CPxcjNu.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
